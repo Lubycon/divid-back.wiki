@@ -1,6 +1,7 @@
 |메소드|경로|설명|
 |------|---|---|
 |POST|/trips|여행등록|
+
 ![스크린샷 2021-05-09 오후 11 28 30](https://user-images.githubusercontent.com/43192041/117576027-32d73800-b11f-11eb-97e9-ecbef685cd6b.png)
 
 ## Request Header
