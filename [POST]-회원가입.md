@@ -8,7 +8,7 @@
 ```
 {
     "Content-Type": "application/json",
-    "accessToken" : "testtesttest"
+    "jwtAccessToken" : "testtesttest"
 }
 ```
 ## Request Body
