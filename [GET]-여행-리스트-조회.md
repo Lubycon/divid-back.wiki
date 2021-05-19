@@ -18,20 +18,22 @@
 ```
 [
     {
-        "tripId": "fe1ba18a-ee08-4212-993c-eaab18dc0ac0",
-        "tripName": "테스트 여행1",
-        "startDate": "2021-05-14",
-        "endDate": "2021-05-16",
-        "end": true,
-        "memberCnt": 1
-    },
-    {
-        "tripId": "f26b3068-a097-438f-afe5-380add5b7c7c",
+        "tripId": "244ba584-099d-4eb3-954e-0766132ac9e1",
         "tripName": "테스트 여행2 여행중!!",
         "startDate": "2021-05-18",
         "endDate": "2021-05-25",
         "end": false,
-        "memberCnt": 1
+        "memberCnt": 2,
+        "userInfoResponseList": [
+            {
+                "nickName": "테스트",
+                "profile": "ico_Bear"
+            },
+            {
+                "nickName": "참여자2",
+                "profile": "ico_Rabbit"
+            }
+        ]
     }
 ]
 ```
