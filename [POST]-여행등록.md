@@ -24,6 +24,6 @@
 <Success> status : 200
 ```
 {
-    "message": "여행 저장 성공"
+    "message": "여행 생성 완료 되었습니다."
 }
 ```
