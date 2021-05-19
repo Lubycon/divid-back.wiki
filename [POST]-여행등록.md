@@ -14,10 +14,10 @@
 ## Request Body
 ```
 {
-  "endDate": "2021-05-13",
-  "ownerId": 0,
-  "startDate": "2021-05-14",
-  "tripNm": "TEST TRIP"
+  "tripName": "테스트 여행2 여행중!!",
+  "startDate": "2021-05-18",
+  "endDate": "2021-05-25",
+  "enterCode" : "77"
 }
 ```
 ## Response
