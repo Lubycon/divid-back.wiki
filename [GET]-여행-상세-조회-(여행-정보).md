@@ -18,7 +18,7 @@
 }
 ```
 ## Response
-<Success> status : 200
+**SUCCESS** status : 200
 ```
 {
     "tripId": "fe1ba18a-ee08-4212-993c-eaab18dc0ac0",
@@ -31,5 +31,19 @@
             "profile": "ico_Bear"
         }
     ]
+}
+```
+**FAIL** status : 400
+```
+{
+    "message": "Entity Not Found"
+}
+```
+**FAIL** status : 403  
+- inviteCode 틀렸을 시
+- 멤버가 아닐 시
+```
+{
+    "message": "Access is Denied"
 }
 ```
