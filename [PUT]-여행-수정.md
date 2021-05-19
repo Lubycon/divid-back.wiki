@@ -11,13 +11,6 @@
     "jwtAccessToken" : "고유 AccessToken"
 }
 ```
-## Request B
-```
-{
-    "Content-Type": "application/json",
-    "jwtAccessToken" : "고유 AccessToken"
-}
-```
 ## Request Body
 ```
 {
