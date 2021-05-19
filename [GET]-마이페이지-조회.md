@@ -1,8 +1,8 @@
 |메소드|경로|설명|
 |------|---|---|
-|GET|/users/login|회원가입|
+|GET|/users/mypage|마이페이지 조회|
 
-<img width="321" alt="스크린샷 2021-05-09 오후 10 49 14" src="https://user-images.githubusercontent.com/43192041/117574606-f0126180-b118-11eb-9733-0eca8082408c.png">
+![스크린샷 2021-05-19 오후 7 29 50](https://user-images.githubusercontent.com/43192041/118798427-965c2500-b8d8-11eb-855f-948436de61b3.png)
 
 ## Request Header
 ```
