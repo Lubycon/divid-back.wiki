@@ -23,6 +23,7 @@
 {
     "tripId": "fe1ba18a-ee08-4212-993c-eaab18dc0ac0",
     "tripName": "테스트 여행1",
+    "inviteCode": "77",
     "startDate": "2021-05-14",
     "endDate": "2021-05-16",
     "userInfoResponseList": [
