@@ -15,6 +15,7 @@
 
 ## Response
 <Success> status : 200
+```
 {
     "message": "회원 탈퇴 완료 되었습니다."
 }
