@@ -25,15 +25,19 @@
         "end": false,
         "memberCnt": 2,
         "userInfoResponseList": [
-            {
-                "nickName": "테스트",
-                "profile": "ico_Bear"
-            },
-            {
-                "nickName": "참여자2",
-                "profile": "ico_Rabbit"
-            }
-        ]
+        {
+            "userId": 2,
+            "nickName": "test",
+            "profile": "ico_Bear",
+            "me": true
+        },
+        {
+            "userId": 1,
+            "nickName": "test2",
+            "profile": "ico_Rabbit",
+            "me": false
+        }
+    ]
     }
 ]
 ```
