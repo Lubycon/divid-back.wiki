@@ -19,17 +19,26 @@
 ```
 ## Response
 **SUCCESS** status : 200
+로그인 유저(me :true) 가장 먼저
 ```
 {
-    "tripId": "fe1ba18a-ee08-4212-993c-eaab18dc0ac0",
-    "tripName": "테스트 여행1",
-    "inviteCode": "77",
-    "startDate": "2021-05-14",
-    "endDate": "2021-05-16",
+    "tripId": "9d2a650f-1528-4e2a-8c50-331e8f959362",
+    "tripName": "여행 테스트",
+    "inviteCode": "75",
+    "startDate": "2021-05-18",
+    "endDate": "2021-05-19",
     "userInfoResponseList": [
         {
-            "nickName": "신유진",
-            "profile": "ico_Bear"
+            "userId": 2,
+            "nickName": "test",
+            "profile": "ico_Bear",
+            "me": true
+        },
+        {
+            "userId": 1,
+            "nickName": "test2",
+            "profile": "ico_Rabbit",
+            "me": false
         }
     ]
 }
