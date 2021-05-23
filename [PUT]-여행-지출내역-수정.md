@@ -1,6 +1,6 @@
 |메소드|경로|설명|
 |------|---|---|
-|GET|/expenses?tripId={tripId}&expenseId={expenseId}|여행 지출 내역 수정|
+|PUT|/expenses?tripId={tripId}&expenseId={expenseId}|여행 지출 내역 수정|
 
 <img width="294" alt="스크린샷 2021-05-23 오전 11 17 22" src="https://user-images.githubusercontent.com/43192041/119245966-75d1ea80-bbb8-11eb-86ce-bb8a05e0a2e3.png">
 
