@@ -13,3 +13,7 @@
 - [[DELETE] 여행 삭제](https://github.com/Lubycon/ourney-back/wiki/%5BDELETE%5D-%EC%97%AC%ED%96%89-%EC%82%AD%EC%A0%9C)
 
 ## 💰내역
+- [[GET] 여행 지출 내역 개별 조회](https://github.com/Lubycon/tipto-back/wiki/%5BGET%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C-%EB%82%B4%EC%97%AD-%EA%B0%9C%EB%B3%84-%EC%A1%B0%ED%9A%8C)
+- [[PUT] 여행 지출 내역 수정](https://github.com/Lubycon/tipto-back/wiki/%5BPUT%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%88%98%EC%A0%95)
+- [[POST] 여행 지출 내역 등록](https://github.com/Lubycon/tipto-back/wiki/%5BPOST%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%9E%85%EB%A0%A5)
+- [[DELETE] 여행 지출 내역 삭제](https://github.com/Lubycon/tipto-back/wiki/%5BDELETE%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C-%EB%82%B4%EC%97%AD-%EC%82%AD%EC%A0%9C)
