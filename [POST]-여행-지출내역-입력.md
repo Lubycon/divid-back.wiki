@@ -2,7 +2,7 @@
 |------|---|---|
 |POST|/expenses |여행 지출내역 입력|
 
-![스크린샷 2021-05-09 오후 11 28 30](https://user-images.githubusercontent.com/43192041/117576027-32d73800-b11f-11eb-97e9-ecbef685cd6b.png)
+<img width="263" alt="스크린샷 2021-05-23 오전 11 20 37" src="https://user-images.githubusercontent.com/43192041/119246040-ea0c8e00-bbb8-11eb-8b89-d72a1d95c847.png">
 
 ## Request Header
 ```
