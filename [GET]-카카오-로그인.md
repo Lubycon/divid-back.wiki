@@ -11,8 +11,13 @@
     "accessToken" : "카카오에서 받은 accessToken" 
 }
 ```
-## Request Body
-
+## Request Header
+```
+{
+    "JwtAccessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWJqZWN0IjoibG9naW4iLfdafsfsaCJpZCI6NSwiaXNzdWVyIjoiU1lKX0lTU1VFIiwiZXhwIjoxNjIxOTQxNTc2fQ.Hl_Gg4t_drgduYF1h1nWWq09hG2Dn0LizqjmDpKaVT8",
+    "JwtRefreshToken" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWJqZWN0IjoibG9naW4iLfdafsfdfasfdsafsdsaCJpZCI6NSwiaXNzdWVyIjoiU1lKX0lTU1VFIiwiZXhwIjoxNjIxOTQxNTc2fQ.Hl_Gg4t_drgduYF1h1nWWq09hG2Dn0LizqjmDpKaVT8" 
+}
+```
 ## Response
 <Success> status : 200
 ```
