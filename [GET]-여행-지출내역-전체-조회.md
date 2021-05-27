@@ -2,7 +2,8 @@
 |------|---|---|
 |GET|/expenses/all?tripId={bee65b83-25bf-48a7-8f56-4a73a1aabf03}|여행 지출내역 전체 조회|
 
-<img width="278" alt="스크린샷 2021-05-23 오후 10 21 26" src="https://user-images.githubusercontent.com/43192041/119262165-384f7a80-bc15-11eb-9945-84883329b456.png">
+![스크린샷 2021-05-27 오후 9 37 28](https://user-images.githubusercontent.com/43192041/119827125-bd979f80-bf33-11eb-9c39-5db208c8bbdb.png)
+
 
 ## Request Header
 ```
