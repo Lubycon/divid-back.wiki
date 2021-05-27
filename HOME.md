@@ -18,3 +18,4 @@
 - [[PUT] 여행 지출 내역 수정](https://github.com/Lubycon/tipto-back/wiki/%5BPUT%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%88%98%EC%A0%95)
 - [[POST] 여행 지출 내역 등록](https://github.com/Lubycon/tipto-back/wiki/%5BPOST%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%9E%85%EB%A0%A5)
 - [[DELETE] 여행 지출 내역 삭제](https://github.com/Lubycon/tipto-back/wiki/%5BDELETE%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C-%EB%82%B4%EC%97%AD-%EC%82%AD%EC%A0%9C)
+- [[GET] 여행 지출내역 리스트 조회](https://github.com/Lubycon/divid-back/wiki/%5BGET%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
