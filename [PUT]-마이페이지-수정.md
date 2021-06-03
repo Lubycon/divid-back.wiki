@@ -15,7 +15,7 @@
 ```
 {
     "nickName" : "TEST",
-    "profile" : "ico_Bear"
+    "profileImg" : "ico_Bear"
 }
 ```
 ## Response
