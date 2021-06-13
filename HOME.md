@@ -20,3 +20,4 @@
 - [[DELETE] 여행 지출 내역 삭제](https://github.com/Lubycon/tipto-back/wiki/%5BDELETE%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C-%EB%82%B4%EC%97%AD-%EC%82%AD%EC%A0%9C)
 - [[GET] 여행 지출내역 리스트 조회](https://github.com/Lubycon/divid-back/wiki/%5BGET%5D-%EC%97%AC%ED%96%89-%EC%A7%80%EC%B6%9C%EB%82%B4%EC%97%AD-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
 - [[GET] 여행 정산내역 상세 조회](https://github.com/Lubycon/divid-back/wiki/%5BGET%5D-%EC%97%AC%ED%96%89-%EC%A0%95%EC%82%B0-%EB%82%B4%EC%97%AD-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+- [[GET] 여행 정산 결과 조회](https://github.com/Lubycon/divid-back/wiki/%5BGET%5D-%EC%97%AC%ED%96%89-%EC%A0%95%EC%82%B0-%EA%B2%B0%EA%B3%BC-%EC%A1%B0%ED%9A%8C)
