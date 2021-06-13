@@ -18,69 +18,157 @@
 ```
 [
     {
-        "id": 1,
         "payDate": "2021-05-20",
-        "totalPrice": 25000,
-        "title": "치킨 테스트",
-        "profileImg": "ico_Bear",
-        "nickName": "친구5",
-        "me": false,
         "calculateListDetails": [
             {
-                "profileImg": "dog",
-                "nickName": "ㅅㅇㅈ",
-                "userId": 5,
-                "payerId": 1,
-                "payDate": "2021-05-20",
-                "price": 5000,
-                "type": "GIVE"
-            },
-            {
+                "id": 1,
+                "payDate": null,
+                "totalPrice": 25000,
+                "title": "치킨 테스트",
                 "profileImg": "ico_Bear",
                 "nickName": "친구5",
-                "userId": 1,
-                "payerId": 1,
-                "payDate": "2021-05-20",
-                "price": 15000,
-                "type": "NO"
-            },
-            {
-                "profileImg": "ico_Bear",
-                "nickName": "친구3",
-                "userId": 3,
-                "payerId": 1,
-                "payDate": "2021-05-20",
-                "price": 5000,
-                "type": "NO"
+                "me": false,
+                "calculateListDetails": [
+                    {
+                        "profileImg": "bear",
+                        "nickName": "ㅅㅇㅈ",
+                        "userId": 5,
+                        "payerId": 1,
+                        "price": 5000,
+                        "type": "GIVE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구3",
+                        "userId": 3,
+                        "payerId": 1,
+                        "price": 5000,
+                        "type": "NO"
+                    }
+                ]
             }
         ]
     },
     {
-        "id": 5,
         "payDate": "2021-05-19",
-        "totalPrice": 20000,
-        "title": "햄버거 테스트",
-        "profileImg": "dog",
-        "nickName": "ㅅㅇㅈ",
-        "me": true,
         "calculateListDetails": [
             {
+                "id": 1,
+                "payDate": null,
+                "totalPrice": 10000,
+                "title": "first",
                 "profileImg": "ico_Bear",
                 "nickName": "친구5",
-                "userId": 1,
-                "payerId": 5,
-                "payDate": "2021-05-19",
-                "price": 15000,
-                "type": "TAKE"
+                "me": false,
+                "calculateListDetails": [
+                    {
+                        "profileImg": "bear",
+                        "nickName": "ㅅㅇㅈ",
+                        "userId": 5,
+                        "payerId": 1,
+                        "price": 5500,
+                        "type": "GIVE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구2",
+                        "userId": 2,
+                        "payerId": 1,
+                        "price": 2500,
+                        "type": "NO"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구5",
+                        "userId": 1,
+                        "payerId": 5,
+                        "price": 15000,
+                        "type": "TAKE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구2",
+                        "userId": 2,
+                        "payerId": 5,
+                        "price": 5000,
+                        "type": "TAKE"
+                    }
+                ]
             },
             {
+                "id": 5,
+                "payDate": null,
+                "totalPrice": 20000,
+                "title": "햄버거 테스트",
+                "profileImg": "bear",
+                "nickName": "ㅅㅇㅈ",
+                "me": true,
+                "calculateListDetails": [
+                    {
+                        "profileImg": "bear",
+                        "nickName": "ㅅㅇㅈ",
+                        "userId": 5,
+                        "payerId": 1,
+                        "price": 5500,
+                        "type": "GIVE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구2",
+                        "userId": 2,
+                        "payerId": 1,
+                        "price": 2500,
+                        "type": "NO"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구5",
+                        "userId": 1,
+                        "payerId": 5,
+                        "price": 15000,
+                        "type": "TAKE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구2",
+                        "userId": 2,
+                        "payerId": 5,
+                        "price": 5000,
+                        "type": "TAKE"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "payDate": "2021-05-17",
+        "calculateListDetails": [
+            {
+                "id": 1,
+                "payDate": null,
+                "totalPrice": 10000,
+                "title": "first",
                 "profileImg": "ico_Bear",
-                "nickName": "친구2",
-                "userId": 2,
-                "payerId": 5,
-                "payDate": "2021-05-19",
-                "price": 5000,
-                "type": "TAKE"
+                "nickName": "친구5",
+                "me": false,
+                "calculateListDetails": [
+                    {
+                        "profileImg": "bear",
+                        "nickName": "ㅅㅇㅈ",
+                        "userId": 5,
+                        "payerId": 1,
+                        "price": 5500,
+                        "type": "GIVE"
+                    },
+                    {
+                        "profileImg": "ico_Bear",
+                        "nickName": "친구2",
+                        "userId": 2,
+                        "payerId": 1,
+                        "price": 2500,
+                        "type": "NO"
+                    }
+                ]
             }
         ]
     }
